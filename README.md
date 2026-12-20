@@ -1,4 +1,11 @@
 # advent lighting pcb
+Here is my holiday / christmas pcb ornament :
+
+it has leds running around a half of the square that will be made to run colours in circles , 9xleds
+
+it has a 5mm diameter hole for it to fit any branch or if not to attach string to it.
+
+<img width="1036" height="802" alt="Screenshot 2026-12-20 234740" src="https://github.com/user-attachments/assets/7ada8744-226d-423b-b475-4d9debcf399e" />
 
 
 
