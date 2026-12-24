@@ -2632,6 +2632,16 @@
 		)
 		(uuid "1d8b618f-095a-4338-b94e-1def48cdd2b1")
 	)
+	(label "CLK"
+		(at 101.6 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "22e1ee2e-8b31-4428-806b-68d321d63f01")
+	)
 	(label "p4"
 		(at 121.92 40.64 0)
 		(effects
