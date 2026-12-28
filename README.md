@@ -5,13 +5,15 @@ it has leds running around a half of the square that will be made to run colours
 
 it has a 5mm diameter hole for it to fit any branch or if not to attach string to it.
 
-<img width="1036" height="802" alt="Screenshot 2026-12-20 234740" src="https://github.com/user-attachments/assets/7ada8744-226d-423b-b475-4d9debcf399e" />
+<img width="650" height="605" alt="image" src="https://github.com/user-attachments/assets/6fb28a6b-3701-4623-b15f-17c569633e6c" />
 
 
 
 
-<img width="909" height="835" alt="image" src="https://github.com/user-attachments/assets/e3a3d07d-977b-4cc1-86d6-6376f43bcef2" />
-<img width="767" height="617" alt="Screenshot 2026-12-21 000438" src="https://github.com/user-attachments/assets/5f3612b7-d097-4964-8892-85e5fadf9b9b" />
+<img width="618" height="514" alt="image" src="https://github.com/user-attachments/assets/3beb966e-3962-4c13-9088-8676d1108c89" />
+
+<img width="883" height="846" alt="image" src="https://github.com/user-attachments/assets/aa673ec7-a757-424f-ab61-be97a1144e99" />
+
 
 
 here is cost of the board with no presoldered components
